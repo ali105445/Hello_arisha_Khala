@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>NIHAD</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="loading-screen" class="overlay">
+        <div class="loader-content">
+            <h1>ম্যাপ লোড হচ্ছে...</h1>
+            <div class="progress-bar">
+                <div id="progress-fill"></div>
+            </div>
+            <p id="loading-text">Loading...</p>
+        </div>
+    </div>
+
+    <div id="start-screen" class="overlay hidden">
+        <div class="start-box">
+            <h1>এই তো, খালাকে খুঁজে পাওয়া গেছে 👀</h1>
+            <p>আপনার জন্য ছোট্ট একটি চাপরি ম্যাপ অপেক্ষা করছে।</p>
+            <button id="start-btn">খালা, তাড়াতাড়ি গেম শুরু করুন</button>
+        </div>
+    </div>
+
+    <div id="game-ui" class="hidden">
+        <div class="hud-box top-left">
+            <div class="player-name">টিমমেট</div>
+            <div class="bar-container">
+                <span class="bar-label">HP</span>
+                <div class="bar bg-green"><div style="width: 100%;"></div></div>
+            </div>
+            <div class="bar-container">
+                <span class="bar-label">XP</span>
+                <div class="bar bg-blue"><div id="xp-fill" style="width: 0%;"></div></div>
+            </div>
+        </div>
+
+        <div class="hud-box top-right">
+            <div class="xp-counter">⭐ এক্সপি: <span id="xp-text">0</span></div>
+            <div class="objective">
+                <span>🎯 লক্ষ্য:</span><br>
+                <span id="objective-text">ম্যাপটি ঘুরে দেখুন</span>
+            </div>
+        </div>
+
+        <div id="action-prompt" class="hidden">
+            <span class="key-hint">E</span> ইন্টারেক্ট করুন
+        </div>
+
+        <div id="toast-notification" class="hidden">মিশন সম্পন্ন!</div>
+
+        <div id="dialogue-box" class="hidden">
+            <div class="speaker" id="dialogue-speaker">এনপিসি</div>
+            <div class="text" id="dialogue-text">হ্যালো!</div>
+            <button id="dialogue-next">পরবর্তী (স্পেস)</button>
+        </div>
+
+        <div id="mobile-controls" class="hidden">
+            <div id="joystick-zone">
+                <div id="joystick-base">
+                    <div id="joystick-stick"></div>
+                </div>
+            </div>
+            <div id="interact-zone">
+                <button id="mobile-interact-btn">ইন্টারেক্ট</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="final-screen" class="overlay hidden">
+        <div class="reward-box">
+            <h1>🎁 Click For Unlock Chapri NIHAD</h1>
+            <p>এখন দেখবেন, গতকাল নিহাদ কীভাবে চাপরি ভিডিও বানাইছে</p>
+            <p>খালা, আমার সাথে খেলার জন্য ধন্যবাদ!</p>
+            
+
+
+            <button id="watch-video-btn">ভিডিও দেখুন</button>
+        </div>
+    </div>
+
+    <canvas id="gameCanvas"></canvas>
+    <script src="script.js"></script>
+</body>
+</html>
